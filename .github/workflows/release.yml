@@ -30,8 +30,6 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - uses: android-actions/setup-android@v3
-
       - name: Set version
         run: |
           BASE=$(grep '^appVersion=' gradle.properties | cut -d= -f2)
